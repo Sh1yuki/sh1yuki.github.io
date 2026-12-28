@@ -10,11 +10,25 @@
   <title>Shiyuki — старые сборки и ЗБТ Genshin Impact</title>
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="shiyuki.png?v=23">
-  <link rel="stylesheet" href="style.css?v=25">
+  <link rel="stylesheet" href="style.css?v=sakura">
   <script src="site.js?v=24" defer></script>
 </head>
 <body id="top">
 <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <defs>
+    <!-- The outline follows the flower on the launcher icon, leaving its square background out. -->
+    <clipPath id="sakuraCut">
+      <path transform="scale(.20415)" d="M553 268 Q602 299 627 340 Q649 295 700 269 Q822 365 750 477 Q855 382 974 483 Q960 520 927 551 Q969 564 997 598 Q928 739 808 702 Q929 801 878 915 Q830 910 806 894 Q809 932 784 972 Q655 958 620 856 Q595 954 456 973 Q432 938 435 893 Q393 914 352 915 Q292 801 436 704 Q303 737 238 598 Q270 562 313 551 Q279 519 267 484 Q385 385 501 480 Q420 366 553 268Z"/>
+    </clipPath>
+    <image id="sakuraMark" href="shiyuki.png?v=23" width="256" height="256" clip-path="url(#sakuraCut)"/>
+    <linearGradient id="petalTint" x1="0" y1="0" x2=".85" y2="1">
+      <stop stop-color="#fff3ff"/><stop offset=".45" stop-color="#ecbcff"/><stop offset="1" stop-color="#a577fb"/>
+    </linearGradient>
+    <g id="sakuraPetal" fill="url(#petalTint)" stroke="none">
+      <path d="M-14 3Q-9-9 5-7Q10-6 14-2L9-1L12 3Q-2 12-14 3Z"/>
+      <path d="M-14 3Q1 3 9-1L12 3Q-2 12-14 3Z" fill="#8441c4" opacity=".32"/>
+    </g>
+  </defs>
   <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 3.8 10.1 2.5V11H1zm10.4-1.5L23 .7V11H11.4zM1 12.4h9.1v8.9L1 20zm10.4 0H23v10.9l-11.6-1.7z"/></symbol>
   <symbol id="ubuntu" viewBox="0 0 24 24"><g stroke="none" fill="currentColor"><circle cx="3" cy="12" r="2.3"/><circle cx="17.4" cy="3.7" r="2.3"/><circle cx="17.4" cy="20.3" r="2.3"/></g><g stroke-width="3.2"><path d="M5.2 8.6A8.2 8.2 0 0 1 13.6 3.9M5.2 15.4A8.2 8.2 0 0 0 13.6 20.1M19.6 7.3A8.1 8.1 0 0 1 19.6 16.7"/></g></symbol>
   <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
@@ -74,12 +88,34 @@
   <p class="intro" data-en="Separate game archives for manual installation. You can also choose a build in Shiyuki.">Архивы для ручной установки. Выбрать сборку можно и в самом лаунчере.</p>
   <div class="buildGrid">
     <article>
-      <div class="scene"><span>Genshin Impact</span><h3>CBT1</h3><span data-en="Build 138541">Сборка 138541</span></div>
+      <div class="scene">
+        <span>Genshin Impact</span>
+        <svg class="sakura" viewBox="0 0 300 200" aria-hidden="true">
+          <use href="#sakuraMark" class="blossom" transform="translate(169 100) rotate(-12) scale(.94) translate(-126 -126)"/>
+          <use href="#sakuraPetal" transform="translate(65 60) rotate(-28) scale(.78)" opacity=".85"/>
+          <use href="#sakuraPetal" transform="translate(7 119) rotate(25) scale(.48)" opacity=".46"/>
+          <use href="#sakuraPetal" transform="translate(81 166) rotate(41) scale(1.05 .83)" opacity=".74"/>
+          <use href="#sakuraPetal" transform="translate(256 27) rotate(-46) scale(.52)" opacity=".65"/>
+          <use href="#sakuraPetal" transform="translate(272 132) rotate(142) scale(.8 .56)" opacity=".98"/>
+        </svg>
+        <h3>CBT1</h3><span data-en="Build 138541">Сборка 138541</span>
+      </div>
       <div class="info"><p data-en="Included with both installers. The Windows build also features the GM menu and NoClip.">Входит в оба установщика. На Windows доступны меню GM и NoClip.</p>
       <a class="archive" download="CBT1.zip" aria-describedby="archiveNote" rel="noreferrer" href="https://drive.usercontent.google.com/download?id=1N0Tiw4v92F1YzC9defYak-_7k2BIT-AN&amp;export=download&amp;confirm=t"><svg><use href="#download"/></svg><b>CBT1.zip</b><span data-en="4.83 GB">4,83 ГБ</span></a></div>
     </article>
     <article>
-      <div class="scene"><span>Genshin Impact</span><h3>CBT2</h3><span data-en="Version 0.7.1">Версия 0.7.1</span></div>
+      <div class="scene sakuraDusk">
+        <span>Genshin Impact</span>
+        <svg class="sakura" viewBox="0 0 300 200" aria-hidden="true">
+          <use href="#sakuraMark" class="blossom" transform="translate(169 100) rotate(16) scale(.94) translate(-126 -126)"/>
+          <use href="#sakuraPetal" transform="translate(27 88) rotate(-148) scale(.86 .64)" opacity=".88"/>
+          <use href="#sakuraPetal" transform="translate(91 32) rotate(47) scale(.51)" opacity=".62"/>
+          <use href="#sakuraPetal" transform="translate(78 145) rotate(-37) scale(.64)" opacity=".7"/>
+          <use href="#sakuraPetal" transform="translate(266 70) rotate(27) scale(1.06 .89)" opacity=".96"/>
+          <use href="#sakuraPetal" transform="translate(244 169) rotate(136) scale(.56 .42)" opacity=".72"/>
+        </svg>
+        <h3>CBT2</h3><span data-en="Version 0.7.1">Версия 0.7.1</span>
+      </div>
       <div class="info"><p data-en="Download from the Windows launcher. Included in the Linux test build, where entering the game world is still unverified.">На Windows скачивается через лаунчер. На Linux уже в комплекте, но вход в мир пока не подтверждён.</p>
       <a class="archive" download="CBT_0.7.1.zip" aria-describedby="archiveNote" rel="noreferrer" href="https://drive.usercontent.google.com/download?id=17VZ6Y6osjnhM69LdldMmkBKjPR6a62WO&amp;export=download&amp;confirm=t"><svg><use href="#download"/></svg><b>CBT_0.7.1.zip</b><span data-en="8.66 GB">8,66 ГБ</span></a></div>
     </article>

@@ -68,8 +68,14 @@ h2{font-size:clamp(32px,3vw,44px);line-height:1.17;letter-spacing:-.04em;font-we
 .buildGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 article,.guides{background:var(--panel);border-radius:22px;border:1px solid var(--line);overflow:hidden}
 article{display:flex;flex-direction:column}
-.scene{padding:27px 30px;display:flex;flex-direction:column;min-height:206px;background:linear-gradient(90deg,#140e3dcb,transparent 90%),url(lanterns.jpg) 72% center /cover}
-article+article .scene{background-image:linear-gradient(90deg,#140e3dcb,transparent 95%),url(valley.jpg);background-position:right center}
+.scene{position:relative;overflow:hidden;padding:27px 30px;display:flex;flex-direction:column;min-height:206px;
+  background:radial-gradient(ellipse 56% 125% at 82% 108%,#8075ffb3,transparent 86%),
+    radial-gradient(ellipse 47% 112% at 70% 14%,#604cd483,transparent),linear-gradient(118deg,#1a1545,#4335a1 78%,#392d81)}
+.sakuraDusk{background:radial-gradient(ellipse 52% 122% at 85% -9%,#d494fa87,transparent 86%),
+    radial-gradient(ellipse 53% 118% at 62% 94%,#873fc759,transparent),linear-gradient(118deg,#251544,#592e91 78%,#47237e)}
+.sakura{position:absolute;pointer-events:none;right:0;top:50%;transform:translateY(-50%);width:min(58%,300px);height:auto;overflow:visible}
+.blossom{filter:drop-shadow(0 7px 12px #16074745) drop-shadow(0 0 18px #caaaff55)}
+.sakuraDusk .blossom{filter:hue-rotate(15deg) brightness(1.08) drop-shadow(0 7px 12px #260b603d) drop-shadow(0 0 18px #f4c3ff5e)}
 .scene span:first-child{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#f5e9ff}
 .scene h3{margin-top:auto;font-size:48px;line-height:1.2;letter-spacing:-.04em}
 .scene span:last-child{font-size:15px;color:#eee6ff}
