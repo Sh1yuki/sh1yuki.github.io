@@ -48,6 +48,8 @@ h1 svg{color:#ffd4ff;width:.24em;height:.24em;position:absolute;top:.09em;right:
 .platform small{font-size:12px;margin-top:3px;opacity:.82}
 .primary{border-color:#d6bdff;background:linear-gradient(115deg,#8664fb,#6441dc);box-shadow:0 5px 30px #8356f660,inset 0 1px 1px #ffffff42;min-width:280px}
 .platform:hover{transform:translateY(-3px);border-color:white;box-shadow:0 8px 26px #9461ef70}
+.downloadNote{margin-top:14px;font-size:13px;line-height:1.5;color:var(--muted);text-wrap:pretty}
+#installerNote{max-width:555px;color:#e5defc;text-shadow:0 1px 5px #17102e}
 .hints{gap:24px;color:#e5defc;font-size:14px;font-weight:500}
 .hints a{gap:8px}
 .hints svg{width:17px;height:17px}
@@ -76,7 +78,10 @@ article+article .scene{background-image:linear-gradient(90deg,#140e3dcb,transpar
 .info p{font-size:15px;color:#d4cde8;padding-bottom:22px}
 .archive{gap:12px;padding-top:18px;border-top:1px solid var(--line);margin-top:auto;color:#f0e2ff}
 .archive span{font-size:14px;color:var(--muted);margin-left:auto}
-.archive svg:last-child,.social svg:last-child{width:16px;height:16px}
+.driveLinks{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:6px}
+.driveLinks a{display:flex;align-items:center;gap:5px;padding:8px 0;color:var(--soft)}
+.driveLinks a:hover{color:var(--pink)}
+.driveLinks svg,.social svg:last-child{width:16px;height:16px}
 .archive:hover{color:#efbafa}
 details{border-bottom:1px solid var(--line);margin-top:8px}
 summary{padding:20px 3px;gap:12px;font-weight:550;cursor:pointer;list-style:none;color:#dfd4ff}

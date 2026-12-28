@@ -10,7 +10,7 @@
   <title>Shiyuki — старые сборки и ЗБТ Genshin Impact</title>
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="shiyuki.png?v=23">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=downloads">
   <script src="site.js?v=23" defer></script>
 </head>
 <body id="top">
@@ -54,13 +54,14 @@
     <h1 id="name">Shiyuki<svg aria-hidden="true"><use href="#star"/></svg></h1>
     <p class="lead" data-en="Launch older builds and closed beta versions of Genshin Impact on your PC.">Лаунчер для запуска старых сборок и ЗБТ Genshin Impact на твоём ПК.</p>
     <div id="downloads">
-      <a href="https://drive.google.com/file/d/1Ye3RRwXMYsWMzMlttXO55orvo-Gx0P5A/view?usp=drivesdk" class="platform primary" target="_blank" rel="noopener noreferrer">
+      <a href="https://drive.usercontent.google.com/download?id=1Ye3RRwXMYsWMzMlttXO55orvo-Gx0P5A&amp;export=download&amp;confirm=t" class="platform primary" download="Shiyuki-1.0-Release-Windows-x64.exe" aria-describedby="installerNote" rel="noreferrer">
         <svg><use href="#windows"/></svg><span><b data-en="Download for Windows">Скачать для Windows</b><small data-en="x64 · 4.18 GB · EXE">x64 · 4,18 ГБ · EXE</small></span><svg><use href="#download"/></svg>
       </a>
-      <a href="https://drive.google.com/file/d/1wGUSqfkd2a2MRc2NfEAxfzqubmAa4TVd/view?usp=drivesdk" class="platform" target="_blank" rel="noopener noreferrer">
+      <a href="https://drive.usercontent.google.com/download?id=1wGUSqfkd2a2MRc2NfEAxfzqubmAa4TVd&amp;export=download&amp;confirm=t" class="platform" download="Shiyuki-Linux-Ubuntu24.04-x64.run" aria-describedby="installerNote" rel="noreferrer">
         <svg><use href="#ubuntu"/></svg><span><b data-en="Download for Linux">Скачать для Linux</b><small data-en="Ubuntu 24.04 · 12.62 GB · Test">Ubuntu 24.04 · 12,62 ГБ · Тест</small></span><svg><use href="#download"/></svg>
       </a>
     </div>
+    <p class="downloadNote" id="installerNote" data-en="These files are too large for Google Drive to scan. Run a virus scan before installation.">Google Диск не проверяет файлы такого размера. Проверь их антивирусом.</p>
     <div class="hints">
       <a href="#install"><svg><use href="#book"/></svg><span data-en="Installation guide">Как установить</span></a>
       <a href="#checks" class="verify"><svg><use href="#shield"/></svg><span data-en="Verify files">Проверить файлы</span></a>
@@ -78,14 +79,15 @@
     <article>
       <div class="scene"><span>Genshin Impact</span><h3>CBT1</h3><span data-en="Build 138541">Сборка 138541</span></div>
       <div class="info"><p data-en="Included with both installers. The Windows build also features the GM menu and NoClip.">Входит в оба установщика. На Windows доступны меню GM и NoClip.</p>
-      <a class="archive" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1N0Tiw4v92F1YzC9defYak-_7k2BIT-AN/view?usp=drivesdk"><svg><use href="#download"/></svg><b>CBT1.zip</b><span data-en="4.83 GB">4,83 ГБ</span><svg><use href="#go"/></svg></a></div>
+      <a class="archive" download="CBT1.zip" aria-describedby="archiveNote" rel="noreferrer" href="https://drive.usercontent.google.com/download?id=1N0Tiw4v92F1YzC9defYak-_7k2BIT-AN&amp;export=download&amp;confirm=t"><svg><use href="#download"/></svg><b>CBT1.zip</b><span data-en="4.83 GB">4,83 ГБ</span></a></div>
     </article>
     <article>
       <div class="scene"><span>Genshin Impact</span><h3>CBT2</h3><span data-en="Version 0.7.1">Версия 0.7.1</span></div>
       <div class="info"><p data-en="Download from the Windows launcher. Included in the Linux test build, where entering the game world is still unverified.">На Windows скачивается через лаунчер. На Linux уже в комплекте, но вход в мир пока не подтверждён.</p>
-      <a class="archive" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/17VZ6Y6osjnhM69LdldMmkBKjPR6a62WO/view?usp=drivesdk"><svg><use href="#download"/></svg><b>CBT_0.7.1.zip</b><span data-en="8.66 GB">8,66 ГБ</span><svg><use href="#go"/></svg></a></div>
+      <a class="archive" download="CBT_0.7.1.zip" aria-describedby="archiveNote" rel="noreferrer" href="https://drive.usercontent.google.com/download?id=17VZ6Y6osjnhM69LdldMmkBKjPR6a62WO&amp;export=download&amp;confirm=t"><svg><use href="#download"/></svg><b>CBT_0.7.1.zip</b><span data-en="8.66 GB">8,66 ГБ</span></a></div>
     </article>
   </div>
+  <p class="downloadNote" id="archiveNote" data-en="Google Drive can't scan archives this large. Run a virus scan before extracting them.">Google Диск не может проверить архивы такого размера. Проверь их антивирусом перед распаковкой.</p>
   <details id="checks">
     <summary><svg><use href="#shield"/></svg><span data-en="SHA-256 checksums">Контрольные суммы SHA-256</span><svg><use href="#chevron"/></svg></summary>
     <div class="hashBody">
@@ -97,6 +99,18 @@
         <dt>CBT1.zip</dt><dd>2e4d190963ee5794d749db5a8eeca8bd9587b0af98da4c82f78c71a1b878dc90</dd>
         <dt>CBT_0.7.1.zip</dt><dd>f52ae5400e0abfa15b2823b0d4f418a41b0108e5ccae78f634c455e24cf9d8e4</dd>
       </dl>
+    </div>
+  </details>
+  <details>
+    <summary><svg><use href="#download"/></svg><span data-en="Download didn't start?">Загрузка не началась?</span><svg><use href="#chevron"/></svg></summary>
+    <div class="hashBody">
+      <p data-en="Open the file in Google Drive and choose Download.">Открой нужный файл на Google Диске и нажми «Скачать».</p>
+      <div class="driveLinks">
+        <a href="https://drive.google.com/file/d/1Ye3RRwXMYsWMzMlttXO55orvo-Gx0P5A/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Windows <svg><use href="#go"/></svg></a>
+        <a href="https://drive.google.com/file/d/1wGUSqfkd2a2MRc2NfEAxfzqubmAa4TVd/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">Linux <svg><use href="#go"/></svg></a>
+        <a href="https://drive.google.com/file/d/1N0Tiw4v92F1YzC9defYak-_7k2BIT-AN/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">CBT1.zip <svg><use href="#go"/></svg></a>
+        <a href="https://drive.google.com/file/d/17VZ6Y6osjnhM69LdldMmkBKjPR6a62WO/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">CBT_0.7.1.zip <svg><use href="#go"/></svg></a>
+      </div>
     </div>
   </details>
 </section>
@@ -119,7 +133,7 @@
     <div id="winGuide">
       <p class="system">Windows x64 &nbsp;·&nbsp; Shiyuki 1.0.6.23</p>
       <ol>
-        <li data-en="Use the Windows button above. Choose Download in Google Drive and verify the EXE checksum before opening it.">Нажми «Скачать для Windows». В Google Диске выбери «Скачать» и сверь контрольную сумму EXE перед запуском.</li>
+        <li data-en="Click “Download for Windows”. Before running the EXE, compare its SHA-256 checksum with the one on this page.">Нажми «Скачать для Windows». Перед запуском сверь SHA-256 скачанного EXE со значением на этой странице.</li>
         <li data-en="Run the installer. By default, it uses C:\Shiyuki. It sets up Fiddler and may download .NET 8 and Visual C++ components.">Запусти установщик. По умолчанию он выберет C:\Shiyuki, настроит Fiddler и при необходимости скачает компоненты .NET 8 и Visual C++.</li>
         <li data-en="Open Shiyuki. CBT1 is included. For CBT2, choose version 0.7.1 and wait for the download to finish. Select Launch when the components are ready.">Открой Shiyuki. CBT1 уже в комплекте. Для CBT2 выбери версию 0.7.1 и дождись загрузки. Когда компоненты будут готовы, нажми «Запустить».</li>
       </ol>
