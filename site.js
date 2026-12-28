@@ -6,6 +6,8 @@ const setPref = (key, value) => { try { localStorage.setItem('shiyuki.' + key, v
 const translated = all('[data-en]').map(el => [el, el.textContent, el.dataset.en]);
 const labels = all('[data-label]').map(el => [el, el.getAttribute('aria-label'), el.dataset.label]);
 const defaultTitle = document.title;
+const description = one('meta[name="description"]');
+const defaultDescription = description.content;
 const motion = one('#motion');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 let animated = !reduced.matches && getPref('petals') !== 'off';
@@ -18,7 +20,10 @@ function motionLabel() {
 function translate(lang) {
   document.documentElement.lang = lang;
   const en = lang === 'en';
-  document.title = en ? 'Shiyuki — CBT1 and CBT2 launcher' : defaultTitle;
+  document.title = en ? 'Shiyuki — Older Genshin Impact builds and closed betas' : defaultTitle;
+  description.content = en
+    ? 'Launch older Genshin Impact builds and closed beta versions on a local server with Shiyuki. Download for Windows or Ubuntu, choose a build and follow the installation guide.'
+    : defaultDescription;
   for (const [el, ru, english] of translated) el.textContent = en ? english : ru;
   for (const [el, ru, english] of labels) el.setAttribute('aria-label', en ? english : ru);
   for (const button of all('[data-lang]')) button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
