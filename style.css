@@ -15,7 +15,8 @@ h1,h2,h3,p{margin:0}
 .wrap{width:min(85%,1180px);margin-inline:auto}
 .hero{position:relative;isolation:isolate;display:flex;flex-direction:column;min-height:clamp(640px,49vw,830px);background:radial-gradient(ellipse at 38% 52%,#483393 0%,#2d256c 42%,#161338 84%)}
 .art,canvas,.hero:after{position:absolute;inset:0;pointer-events:none;z-index:-1}
-.art{background:url(moon.jpg) 52% 50% / cover no-repeat;left:14%;mask-image:linear-gradient(to right,transparent,#000 38%)}
+/* Keep the moon clear of the copy and cap the 3:1 scene at the widest hero crop. */
+.art{background:url(sakura-moon.png) 60% 50% / cover no-repeat;left:max(14%,100% - 2490px);mask-image:linear-gradient(to right,transparent,#000 38%)}
 .hero:after{content:"";background:linear-gradient(180deg,#100c2b94,transparent 23%,transparent 68%,#130f2e85 86%,var(--sheet) 100%),linear-gradient(90deg,#141132c9 0%,#1d154e8a 32%,#2118460d 64%,transparent 90%)}
 canvas{z-index:0;width:100%;height:100%;mask-image:linear-gradient(black 80%,transparent)}
 header,.tools,nav,.brand,.lang,.hints,.hints a,.eyebrow,#downloads,.platform,.bottom,#motion,.heading,.archive,summary,.choose,.choose button,aside,.social,.social a,footer>.wrap{display:flex;align-items:center}
@@ -119,9 +120,9 @@ footer p{font-size:13px;margin-top:12px;color:var(--muted)}
 .social{gap:26px;flex-wrap:wrap}
 .social a{gap:8px;font-size:14px;color:#ddd2fa}
 [hidden]{display:none!important}
-@media(min-width:1800px){.heroContent{padding-block:90px 70px}.art{background-position:center 42%}}
+@media(min-width:1800px){.heroContent{padding-block:90px 70px}}
 @media(max-width:1110px){
-  .wrap{width:89%}.hero{min-height:635px}.art{left:18%;background-position:49% 50%}
+  .wrap{width:89%}.hero{min-height:635px}.art{left:18%;background-position:57% 50%}
   .lead{max-width:455px}.platform{min-width:0;gap:12px;padding:15px}.platform b{font-size:15px}
   .scene{padding:22px}.info{padding:18px 22px}
 }
@@ -131,7 +132,7 @@ footer p{font-size:13px;margin-top:12px;color:var(--muted)}
   #navButton{display:grid}
   nav{position:absolute;top:calc(100% + 6px);right:0;display:none;background:#221a47;border:1px solid var(--line);border-radius:16px;padding:12px;min-width:215px;box-shadow:0 12px 30px #170e34bb}
   nav.visible{display:grid;gap:0}nav a{padding:12px}
-  .art{left:10%;background-position:40% 50%}
+  .art{left:10%}
   .hero:after{background:linear-gradient(180deg,#100c2b9e,transparent 28%,#120c34a8 72%,var(--sheet)),linear-gradient(90deg,#1d154ecc,transparent 84%)}
   .buildGrid{gap:14px}.scene{min-height:176px}.scene h3{font-size:41px}.info,.scene{padding:17px}
   .archive{font-size:14px;gap:7px}.archive span{font-size:13px}
@@ -142,7 +143,7 @@ footer p{font-size:13px;margin-top:12px;color:var(--muted)}
   header{height:69px}.tools{gap:8px}.lang button{line-height:28px;width:35px;font-size:12px}
   #navButton{width:36px;height:36px}.brand{font-size:20px}.brand img{width:34px;height:34px}
   .hero{min-height:0;background:#19143b}
-  .art{inset:0 0 auto;height:clamp(370px,85vw,540px);mask-image:linear-gradient(black 56%,transparent);background-position:64% 50%}
+  .art{inset:0 0 auto;height:clamp(370px,85vw,540px);mask-image:linear-gradient(black 56%,transparent);background-position:62% 50%}
   .hero:after{background:linear-gradient(180deg,#0d0a288c,transparent 18%,#15103929 31%,#181338c9 52%,transparent 80%,var(--sheet)),linear-gradient(55deg,#19143b 25%,transparent 68%)}
   .heroContent{padding:clamp(164px,39vw,220px) 0 10px}
   .eyebrow{font-size:11px;gap:8px;text-shadow:0 1px 5px #1c133f}
