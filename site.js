@@ -64,39 +64,6 @@ tabs.forEach(tab => { tab.onclick = () => guide(tab); });
 all('.platform').forEach((a, i) => { a.addEventListener('click', () => guide(tabs[i])); });
 guide(tabs[0]);
 
-const dialog = one('dialog');
-const gallery = all('.shots a');
-let slide = 0;
-function view(index) {
-  slide = (index + gallery.length) % gallery.length;
-  const item = gallery[slide];
-  one('#photo').src = item.href;
-  one('#photo').alt = item.querySelector('b').textContent;
-  one('#caption').textContent = one('#photo').alt + '  ·  ' + (slide + 1) + ' / ' + gallery.length;
-}
-if (dialog.showModal) gallery.forEach((item, index) => {
-  item.onclick = event => {
-    if (event.ctrlKey || event.metaKey || event.shiftKey) return;
-    event.preventDefault();
-    view(index);
-    dialog.showModal();
-  };
-});
-one('#prev').onclick = () => view(slide - 1);
-one('#next').onclick = () => view(slide + 1);
-one('#dismiss').onclick = () => dialog.close();
-dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
-dialog.onkeydown = event => {
-  if (event.key === 'ArrowRight') view(slide + 1);
-  if (event.key === 'ArrowLeft') view(slide - 1);
-};
-let touchStart;
-dialog.addEventListener('touchstart', event => { touchStart = event.changedTouches[0].clientX; }, {passive:true});
-dialog.addEventListener('touchend', event => {
-  const shift = touchStart - event.changedTouches[0].clientX;
-  if (Math.abs(shift) > 50) view(slide + Math.sign(shift));
-}, {passive:true});
-
 // Draw each petal on its own tilted plane. The projected width changes as it turns.
 const canvas = one('canvas');
 const ctx = canvas.getContext('2d');
