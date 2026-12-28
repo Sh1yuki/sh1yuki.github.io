@@ -106,14 +106,10 @@ li:before{content:counter(step);border:1px solid #d5b9ff52;background:#a278ff1c;
 li code{display:block;width:fit-content;background:#100e26;padding:9px 14px;border-radius:8px;margin-top:12px}
 aside{border-top:1px solid var(--line);padding-top:20px;margin-top:26px;gap:12px;color:#d4cce8;font-size:14px}
 aside svg{color:#d7acff}
-.timeline>div{display:grid;align-items:baseline;grid-template-columns:265px 1fr;gap:18px;padding:22px 0;border-top:1px solid var(--line)}
-.timeline h3{font-size:18px;font-weight:600}
-.timeline small{color:#cbadee;font-weight:500;font-size:13px;margin-left:10px}
-.timeline p,footer p{color:var(--muted)}
 footer{margin-top:72px;border-top:1px solid var(--line);background:linear-gradient(180deg,var(--sheet),#211942)}
 footer>.wrap{padding:46px 0;justify-content:space-between;gap:28px;flex-wrap:wrap}
 footer .brand{font-size:21px}
-footer p{font-size:13px;margin-top:12px}
+footer p{font-size:13px;margin-top:12px;color:var(--muted)}
 .social{gap:26px;flex-wrap:wrap}
 .social a{gap:8px;font-size:14px;color:#ddd2fa}
 [hidden]{display:none!important}
@@ -133,7 +129,7 @@ footer p{font-size:13px;margin-top:12px}
   .hero:after{background:linear-gradient(180deg,#100c2b9e,transparent 28%,#120c34a8 72%,var(--sheet)),linear-gradient(90deg,#1d154ecc,transparent 84%)}
   .buildGrid{gap:14px}.scene{min-height:176px}.scene h3{font-size:41px}.info,.scene{padding:17px}
   .archive{font-size:14px;gap:7px}.archive span{font-size:13px}
-  .timeline>div{grid-template-columns:210px 1fr}.social{gap:18px}
+  .social{gap:18px}
 }
 @media(max-width:660px){
   .wrap{width:89.5%}
@@ -152,13 +148,13 @@ footer p{font-size:13px;margin-top:12px}
   .bottom{height:53px}#motion{font-size:12px;padding:7px 11px}.down svg{width:24px}
   #builds{margin-top:41px}
   .part{margin-top:58px}.heading{margin-bottom:20px;gap:17px}.intro{font-size:15px;margin:-6px 0 20px}
-  .buildGrid,.timeline>div{grid-template-columns:1fr}
+  .buildGrid{grid-template-columns:1fr}
   .scene{min-height:168px}.scene,.info{padding:20px}
   .archive{font-size:15px;gap:9px}
   summary{font-size:14px}.hashBody,code,dd{font-size:13px}
   .guides{padding:18px}.choose{gap:7px}.choose button{justify-content:center;flex:1;padding:10px 6px;font-size:14px}
   li{padding-left:35px;font-size:15px}li:before{width:23px;height:23px;font-size:12px}
-  aside{align-items:flex-start;font-size:13px}.timeline>div{gap:7px;padding:17px 0}.timeline p{font-size:15px}
+  aside{align-items:flex-start;font-size:13px}
   footer{margin-top:40px}footer>.wrap{padding:32px 0;gap:18px}.social{display:grid;gap:0}
 }
 @media(max-width:370px){.hints{font-size:12px;gap:10px}.hints a{gap:4px}h2{font-size:28px}.platform b{font-size:15px}.tools{gap:5px}}
