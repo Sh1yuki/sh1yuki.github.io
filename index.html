@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#161234">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Shiyuki 1.0 — лаунчер для Genshin Impact CBT1 и CBT2. Скачать для Windows и Ubuntu, выбрать сборку и открыть инструкцию по установке.">
+  <title>Shiyuki — лаунчер CBT1 и CBT2</title>
+  <link rel="icon" href="shiyuki.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+  <symbol id="windows" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M1 3.8 10.1 2.5V11H1zm10.4-1.5L23 .7V11H11.4zM1 12.4h9.1v8.9L1 20zm10.4 0H23v10.9l-11.6-1.7z"/></symbol>
+  <symbol id="ubuntu" viewBox="0 0 24 24"><g stroke="none" fill="currentColor"><circle cx="3" cy="12" r="2.3"/><circle cx="17.4" cy="3.7" r="2.3"/><circle cx="17.4" cy="20.3" r="2.3"/></g><g stroke-width="3.2"><path d="M5.2 8.6A8.2 8.2 0 0 1 13.6 3.9M5.2 15.4A8.2 8.2 0 0 0 13.6 20.1M19.6 7.3A8.1 8.1 0 0 1 19.6 16.7"/></g></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="book" viewBox="0 0 24 24"><path d="M12 6q-4-3-10-2v15q6-1 10 2 4-3 10-2V4q-6-1-10 2v15"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6q0 7-8 11-8-4-8-11V5zM8.5 11.6l2.4 2.4 4.7-5"/></symbol>
+  <symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8z" fill="currentColor"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+  <symbol id="star" viewBox="0 0 24 24"><path d="M12 0C13.7 9 15 10.3 24 12 15 13.6 13.6 15 12 24 10.3 15 9 13.6 0 12 9 10.3 10.3 9 12 0" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></symbol>
+  <symbol id="telegram" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M21.9 3.5C22.7 4.1 20 17 19.4 20c-.3 1.4-1 1.5-2.1.9l-6.4-4.4c-.9-.6-.9-1.1-.1-1.9L17 8.4c.5-.6.1-.8-.6-.4l-8.6 5.5c-.6.4-1 .4-1.7.2l-4.4-1.4c-1.2-.4-1.2-1 .1-1.6l17.8-7.1c1-.4 1.8-.5 2.3-.1"/></symbol>
+  <symbol id="discord" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M5 4.6Q7 3.5 9.5 3l.7 1.5q2-.3 3.6 0l.7-1.5Q17 3.5 19 4.6q4 5 4 13-2.7 2-6 3l-1.5-2.3 2-1-.5-.6q-5 2.5-10 0l-.5.6 2 1L7 20.6q-3.3-1-6-3 0-8 4-13M7 12.5a1.9 2.2 0 1 0 3.8 0 1.9 2.2 0 1 0-3.8 0m6.2 0a1.9 2.2 0 1 0 3.8 0 1.9 2.2 0 1 0-3.8 0"/></symbol>
+</svg>
+<a class="skip" href="#downloads" data-en="Skip to downloads">Перейти к скачиванию</a>
+<main>
+<section class="hero" aria-labelledby="name">
+  <div class="art" aria-hidden="true"></div>
+  <canvas aria-hidden="true"></canvas>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="shiyuki.png" alt="" width="42" height="42">Shiyuki</a>
+    <nav id="links">
+      <a href="#builds" data-en="Builds">Сборки</a>
+      <a href="#gallery" data-en="Gallery">Галерея</a>
+      <a href="#install" data-en="Installation">Установка</a>
+      <a href="#updates" data-en="Updates">Обновления</a>
+    </nav>
+    <div class="tools">
+      <div class="lang"><button lang="ru" aria-pressed="true" data-lang="ru">RU</button><button lang="en" aria-pressed="false" data-lang="en">EN</button></div>
+      <button id="navButton" aria-controls="links" aria-expanded="false" aria-label="Меню" data-label="Menu"><svg><use href="#menu"/></svg></button>
+    </div>
+  </header>
+  <div class="wrap heroContent">
+    <div class="eyebrow"><svg><use href="#star"/></svg> 1.0 Release <i></i></div>
+    <h1 id="name">Shiyuki<svg aria-hidden="true"><use href="#star"/></svg></h1>
+    <p class="lead" data-en="Explore the first two closed beta builds of Genshin Impact with a local server on your PC.">Лаунчер для первых двух закрытых бета-тестов Genshin Impact с локальным сервером на твоём ПК.</p>
+    <div id="downloads">
+      <a href="https://drive.google.com/file/d/1Ye3RRwXMYsWMzMlttXO55orvo-Gx0P5A/view?usp=drivesdk" class="platform primary" target="_blank" rel="noopener noreferrer">
+        <svg><use href="#windows"/></svg><span><b data-en="Download for Windows">Скачать для Windows</b><small data-en="x64 · 4.18 GB · EXE">x64 · 4,18 ГБ · EXE</small></span><svg><use href="#download"/></svg>
+      </a>
+      <a href="https://drive.google.com/file/d/1wGUSqfkd2a2MRc2NfEAxfzqubmAa4TVd/view?usp=drivesdk" class="platform" target="_blank" rel="noopener noreferrer">
+        <svg><use href="#ubuntu"/></svg><span><b data-en="Download for Linux">Скачать для Linux</b><small data-en="Ubuntu 24.04 · 12.62 GB · Test">Ubuntu 24.04 · 12,62 ГБ · Тест</small></span><svg><use href="#download"/></svg>
+      </a>
+    </div>
+    <div class="hints">
+      <a href="#install"><svg><use href="#book"/></svg><span data-en="Installation guide">Как установить</span></a>
+      <a href="#checks" class="verify"><svg><use href="#shield"/></svg><span data-en="Verify files">Проверить файлы</span></a>
+    </div>
+  </div>
+  <div class="wrap bottom">
+    <a class="down" href="#builds" aria-label="К сборкам" data-label="Browse builds"><svg><use href="#chevron"/></svg></a>
+    <button id="motion" aria-pressed="true"><svg><use href="#pause"/></svg><span data-en="Petals">Лепестки</span></button>
+  </div>
+</section>
+<section class="wrap part" id="builds">
+  <div class="heading"><h2 data-en="Game builds">Сборки игры</h2><i></i></div>
+  <p class="intro" data-en="Separate game archives for manual installation. You can also choose a build in Shiyuki.">Архивы для ручной установки. Выбрать сборку можно и в самом лаунчере.</p>
+  <div class="buildGrid">
+    <article>
+      <div class="scene"><span>Genshin Impact</span><h3>CBT1</h3><span data-en="Build 138541">Сборка 138541</span></div>
+      <div class="info"><p data-en="Included with both installers. The Windows build also features the GM menu and NoClip.">Входит в оба установщика. На Windows доступны меню GM и NoClip.</p>
+      <a class="archive" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/1N0Tiw4v92F1YzC9defYak-_7k2BIT-AN/view?usp=drivesdk"><svg><use href="#download"/></svg><b>CBT1.zip</b><span data-en="4.83 GB">4,83 ГБ</span><svg><use href="#go"/></svg></a></div>
+    </article>
+    <article>
+      <div class="scene"><span>Genshin Impact</span><h3>CBT2</h3><span data-en="Version 0.7.1">Версия 0.7.1</span></div>
+      <div class="info"><p data-en="Download from the Windows launcher. Included in the Linux test build, where entering the game world is still unverified.">На Windows скачивается через лаунчер. На Linux уже в комплекте, но вход в мир пока не подтверждён.</p>
+      <a class="archive" target="_blank" rel="noopener noreferrer" href="https://drive.google.com/file/d/17VZ6Y6osjnhM69LdldMmkBKjPR6a62WO/view?usp=drivesdk"><svg><use href="#download"/></svg><b>CBT_0.7.1.zip</b><span data-en="8.66 GB">8,66 ГБ</span><svg><use href="#go"/></svg></a></div>
+    </article>
+  </div>
+  <details id="checks">
+    <summary><svg><use href="#shield"/></svg><span data-en="SHA-256 checksums">Контрольные суммы SHA-256</span><svg><use href="#chevron"/></svg></summary>
+    <div class="hashBody">
+      <p data-en="Compare the SHA-256 value of your downloaded file to the corresponding line below. If it differs, do not run the file. A match does not guarantee that the software is safe.">Сравни SHA-256 скачанного файла со строкой ниже. Если значения отличаются, не запускай файл. Совпадение не гарантирует безопасность программы.</p>
+      <p>PowerShell <code>Get-FileHash -Algorithm SHA256 "PATH"</code><br>Ubuntu <code>sha256sum "PATH"</code><br><span data-en="Replace PATH with the path to your file.">Замени PATH на путь к файлу.</span></p>
+      <dl>
+        <dt>Windows · 1.0.6.23</dt><dd>7b49f202a1b161102ac6c625f79a6e4c97913a5f6c8d3eb23cf1544674122540</dd>
+        <dt>Ubuntu · 1.0.6.22-2</dt><dd>c0685f3e9ec01f905fa13c6a7a142fa129f609b7630a094e36fdfc83d264823d</dd>
+        <dt>CBT1.zip</dt><dd>2e4d190963ee5794d749db5a8eeca8bd9587b0af98da4c82f78c71a1b878dc90</dd>
+        <dt>CBT_0.7.1.zip</dt><dd>f52ae5400e0abfa15b2823b0d4f418a41b0108e5ccae78f634c455e24cf9d8e4</dd>
+      </dl>
+    </div>
+  </details>
+</section>
+<section class="wrap part" id="gallery">
+  <div class="heading"><h2 data-en="Gallery">Галерея</h2><i></i></div>
+  <p class="intro" data-en="Shiyuki on Ubuntu Desktop 24.04">Shiyuki на Ubuntu Desktop 24.04</p>
+  <div class="shots">
+    <a href="launcher.png"><span><img src="launcher.png" alt="" loading="lazy"></span><b data-en="Launcher home">Главное окно</b><svg><use href="#expand"/></svg></a>
+    <a href="settings.png"><span><img src="settings.png" alt="" loading="lazy"></span><b data-en="Display settings">Настройки экрана</b><svg><use href="#expand"/></svg></a>
+    <a href="launch.png"><span><img src="launch.png" alt="" loading="lazy"></span><b data-en="Launching CBT1">Запуск CBT1</b><svg><use href="#expand"/></svg></a>
+  </div>
+</section>
+<section class="wrap part" id="install">
+  <div class="heading"><h2 data-en="Installation">Установка</h2><i></i></div>
+  <div class="guides">
+    <div class="choose">
+      <button aria-pressed="true" aria-controls="winGuide"><svg><use href="#windows"/></svg>Windows</button>
+      <button aria-pressed="false" aria-controls="linuxGuide"><svg><use href="#ubuntu"/></svg>Linux</button>
+    </div>
+    <div id="winGuide">
+      <p class="system">Windows x64 &nbsp;·&nbsp; Shiyuki 1.0.6.23</p>
+      <ol>
+        <li data-en="Use the Windows button above. Choose Download in Google Drive and verify the EXE checksum before opening it.">Нажми «Скачать для Windows». В Google Диске выбери «Скачать» и сверь контрольную сумму EXE перед запуском.</li>
+        <li data-en="Run the installer. By default, it uses C:\Shiyuki. It sets up Fiddler and may download .NET 8 and Visual C++ components.">Запусти установщик. По умолчанию он выберет C:\Shiyuki, настроит Fiddler и при необходимости скачает компоненты .NET 8 и Visual C++.</li>
+        <li data-en="Open Shiyuki. CBT1 is included. For CBT2, choose version 0.7.1 and wait for the download to finish. Select Launch when the components are ready.">Открой Shiyuki. CBT1 уже в комплекте. Для CBT2 выбери версию 0.7.1 и дождись загрузки. Когда компоненты будут готовы, нажми «Запустить».</li>
+      </ol>
+    </div>
+    <div id="linuxGuide">
+      <p class="system" data-en="Ubuntu Desktop 24.04 x64 · 1.0.6.22-2 · Test build">Ubuntu Desktop 24.04 x64 · 1.0.6.22-2 · Тестовая сборка</p>
+      <ol>
+        <li data-en="Allow 35 GiB of free space in addition to the installer. You need Vulkan, systemd, X11 or XWayland and internet access. CBT2 also requires AVX.">Оставь 35 ГиБ свободного места помимо установщика. Нужны Vulkan, systemd, X11 или XWayland и интернет. Для CBT2 также нужен процессор с AVX.</li>
+        <li><span data-en="Download and verify the RUN file. Open a terminal in its folder and run this as a regular user. The installer will request sudo when needed.">Скачай и проверь RUN-файл. Открой терминал в папке с ним и выполни команду от обычного пользователя. Установщик сам запросит sudo.</span><code>bash ./Shiyuki-Linux-Ubuntu24.04-x64.run</code></li>
+        <li data-en="Open Shiyuki from the applications menu, select a build and click Launch. Both builds use Wine 11. Entry into the game world has only been verified for CBT1 on Linux.">Открой Shiyuki в меню приложений, выбери сборку и нажми «Запустить». Обе сборки используют Wine 11. На Linux вход в мир проверен только для CBT1.</li>
+      </ol>
+    </div>
+    <aside><svg><use href="#shield"/></svg><span data-en="The launcher runs a local server and proxy. Use separate test credentials. Never enter your real game account password.">Лаунчер запускает локальный сервер и прокси. Используй отдельные тестовые данные. Не вводи пароль от настоящего игрового аккаунта.</span></aside>
+  </div>
+</section>
+<section class="wrap part" id="updates">
+  <div class="heading"><h2 data-en="Release history">История обновлений</h2><i></i></div>
+  <div class="timeline">
+    <div><h3>1.0.6.23 <small>Windows</small></h3><p data-en="The launcher now displays the name “1.0 Release”. The internal build number is 1.0.6.23.">Лаунчер теперь показывает название «1.0 Release». Внутренний номер сборки — 1.0.6.23.</p></div>
+    <div><h3>1.0.6.22-2 <small>Linux</small></h3><p data-en="Ubuntu test release with CBT1 and CBT2 in separate Wine 11 profiles.">Тестовый выпуск для Ubuntu с отдельными профилями Wine 11 для CBT1 и CBT2.</p></div>
+    <div><h3>1.0.6.21–22 <small>Windows</small></h3><p data-en="Launcher updates from Google Drive with signature verification.">Обновления лаунчера через Google Диск с проверкой цифровой подписи.</p></div>
+    <div><h3>1.0.6.20 <small>Windows</small></h3><p data-en="Manage local builds from the launcher.">Управление локальными сборками из лаунчера.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div><a class="brand" href="#top"><img src="shiyuki.png" loading="lazy" width="36" height="36" alt="">Shiyuki</a>
+      <p data-en="An independent fan project. Not affiliated with HoYoverse.">Независимый фан-проект. Не связан с HoYoverse.</p></div>
+    <div class="social">
+      <a href="https://discord.gg/aArQjy4pn" target="_blank" rel="noopener noreferrer"><svg><use href="#discord"/></svg>Discord · chococord<svg><use href="#go"/></svg></a>
+      <a href="https://t.me/wolfiechar" target="_blank" rel="noopener noreferrer"><svg><use href="#telegram"/></svg>Telegram · Volkoluck<svg><use href="#go"/></svg></a>
+    </div>
+  </div>
+</footer>
+<dialog aria-labelledby="caption">
+  <button id="dismiss" aria-label="Закрыть" data-label="Close" autofocus><svg><use href="#close"/></svg></button>
+  <img id="photo" alt="">
+  <div class="controls">
+    <button id="prev" aria-label="Предыдущий снимок" data-label="Previous screenshot"><svg><use href="#chevron"/></svg></button>
+    <span id="caption" aria-live="polite"></span>
+    <button id="next" aria-label="Следующий снимок" data-label="Next screenshot"><svg><use href="#chevron"/></svg></button>
+  </div>
+</dialog>
+</body>
+</html>
