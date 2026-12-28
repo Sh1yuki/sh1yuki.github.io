@@ -120,7 +120,6 @@ footer p{font-size:13px;margin-top:12px;color:var(--muted)}
 .social{display:grid;grid-template-columns:repeat(2,max-content);gap:2px 32px}
 .social a{gap:8px;min-height:44px;font-size:14px;color:#ddd2fa}
 .social svg:last-child{margin-left:auto}
-.social .server{grid-column:1/-1;border-top:1px solid var(--line);margin-top:4px;padding-top:13px}
 [hidden]{display:none!important}
 @media(min-width:1800px){.heroContent{padding-block:90px 70px}}
 @media(max-width:1110px){
