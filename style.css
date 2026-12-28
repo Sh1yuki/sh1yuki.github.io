@@ -117,8 +117,9 @@ footer{margin-top:72px;border-top:1px solid var(--line);background:linear-gradie
 footer>.wrap{padding:46px 0;justify-content:space-between;gap:28px;flex-wrap:wrap}
 footer .brand{font-size:21px}
 footer p{font-size:13px;margin-top:12px;color:var(--muted)}
-.social{gap:26px;flex-wrap:wrap}
-.social a{gap:8px;font-size:14px;color:#ddd2fa}
+.social{display:grid;grid-template-columns:repeat(2,max-content);gap:2px 32px}
+.social a{gap:8px;min-height:44px;font-size:14px;color:#ddd2fa}
+.social svg:last-child{margin-left:auto}
 [hidden]{display:none!important}
 @media(min-width:1800px){.heroContent{padding-block:90px 70px}}
 @media(max-width:1110px){
@@ -136,7 +137,7 @@ footer p{font-size:13px;margin-top:12px;color:var(--muted)}
   .hero:after{background:linear-gradient(180deg,#100c2b9e,transparent 28%,#120c34a8 72%,var(--sheet)),linear-gradient(90deg,#1d154ecc,transparent 84%)}
   .buildGrid{gap:14px}.scene{min-height:176px}.scene h3{font-size:41px}.info,.scene{padding:17px}
   .archive{font-size:14px;gap:7px}.archive span{font-size:13px}
-  .social{gap:18px}
+  .social{column-gap:22px}
 }
 @media(max-width:660px){
   .wrap{width:89.5%}
@@ -162,7 +163,7 @@ footer p{font-size:13px;margin-top:12px;color:var(--muted)}
   .guides{padding:18px}.choose{gap:7px}.choose button{justify-content:center;flex:1;padding:10px 6px;font-size:14px}
   li{padding-left:35px;font-size:15px}li:before{width:23px;height:23px;font-size:12px}
   aside{align-items:flex-start;font-size:13px}
-  footer{margin-top:40px}footer>.wrap{padding:32px 0;gap:18px}.social{display:grid;gap:0}
+  footer{margin-top:40px}footer>.wrap{padding:32px 0;gap:18px}.social{grid-template-columns:1fr;gap:0}
 }
 @media(max-width:370px){.hints{font-size:12px;gap:10px}.hints a{gap:4px}h2{font-size:28px}.platform b{font-size:15px}.tools{gap:5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
