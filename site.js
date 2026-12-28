@@ -5,6 +5,8 @@ const getPref = key => { try { return localStorage.getItem('shiyuki.' + key); } 
 const setPref = (key, value) => { try { localStorage.setItem('shiyuki.' + key, value); } catch {} };
 const translated = all('[data-en]').map(el => [el, el.textContent, el.dataset.en]);
 const labels = all('[data-label]').map(el => [el, el.getAttribute('aria-label'), el.dataset.label]);
+const languageButtons = all('[data-lang]');
+const supportedLanguages = new Set(languageButtons.map(button => button.dataset.lang));
 const defaultTitle = document.title;
 const description = one('meta[name="description"]');
 const defaultDescription = description.content;
@@ -26,11 +28,25 @@ function translate(lang) {
     : defaultDescription;
   for (const [el, ru, english] of translated) el.textContent = en ? english : ru;
   for (const [el, ru, english] of labels) el.setAttribute('aria-label', en ? english : ru);
-  for (const button of all('[data-lang]')) button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
+  for (const button of languageButtons) button.setAttribute('aria-pressed', String(button.dataset.lang === lang));
   motionLabel();
 }
-translate(getPref('lang') === 'en' ? 'en' : 'ru');
-for (const button of all('[data-lang]')) button.onclick = () => {
+function browserLanguage() {
+  const locales = navigator.languages?.length ? navigator.languages : [navigator.language];
+  for (const locale of locales) {
+    const lang = (locale || '').toLowerCase().split(/[-_]/, 1)[0];
+    if (supportedLanguages.has(lang)) return lang;
+  }
+  return 'en';
+}
+const savedLanguage = getPref('lang');
+let followBrowser = !supportedLanguages.has(savedLanguage);
+translate(followBrowser ? browserLanguage() : savedLanguage);
+window.addEventListener('languagechange', () => {
+  if (followBrowser) translate(browserLanguage());
+});
+for (const button of languageButtons) button.onclick = () => {
+  followBrowser = false;
   translate(button.dataset.lang);
   setPref('lang', button.dataset.lang);
 };
